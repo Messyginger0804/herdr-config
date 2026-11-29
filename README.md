@@ -107,4 +107,4 @@ Left out on purpose: mobile bridge (tokens), logs, sockets, telemetry, session/v
 
 ## Refreshing
 
-Run `./sync.sh` on the Linux machine to re-copy the live config into this repo, then review and commit.
+Run `./sync.sh` on the Linux machine to re-copy the live config into this repo, then commit and push it (it skips the commit when nothing changed and aborts if a secret-looking value is staged).
