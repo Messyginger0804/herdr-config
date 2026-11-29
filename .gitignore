@@ -1,0 +1,15 @@
+herdr-mobile-bridge/
+*.sock
+*.log
+telemetry/
+session.json
+sessions/
+session-snapshots/
+view.json
+window.json
+update-notes*
+AGENTS.md
+*.d.ts
+*.bak*
+node_modules/
+data/
